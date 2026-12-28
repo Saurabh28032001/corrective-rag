@@ -1,0 +1,14 @@
+# LangChain integrations and core
+langchain-community
+langchain-openai
+langchain-text-splitters
+langchain-core
+langgraph
+
+# Document loading and vector store dependencies
+pypdf
+faiss-cpu
+
+# Environment variables and Tavily search
+python-dotenv
+tavily-python

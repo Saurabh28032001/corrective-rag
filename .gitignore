@@ -1,0 +1,6 @@
+.env
+cr/
+*.pdf
+.ipynb_checkpoints/
+__pycache__/
+faiss_index/
